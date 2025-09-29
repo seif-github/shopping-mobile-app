@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252979054677",
+    "project_id": "alimama-48eaf",
+    "storage_bucket": "alimama-48eaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252979054677:android:fa3848727763f822bdacdc",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTZzcmQdemoSNwCFqFQf9uScLLJu8ph0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
